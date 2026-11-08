@@ -79,6 +79,7 @@ footer b{color:var(--teal)}
 <script>
 // Edit this list to add or change tools: name, tag, desc, cat, icon, color, url
 var P={
+play:"M4 5h16v14H4zM10 9l5 3-5 3z",
 wave:"M3 9c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 14c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2",
 doc:"M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6",
 cube:"M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5",
@@ -98,10 +99,11 @@ var TOOLS=[
 {name:"Piping Cost Estimator",tag:"COST ESTIMATION",desc:"Estimate pipe, fittings and valve costs for your project.",cat:"Piping",icon:"calc",color:"#f59e6b",url:"https://hishammo07.github.io/Piping/Piping-Cost-v01.html"},
 {name:"HVAC MEP Designer",tag:"HVAC AND MEP",desc:"HVAC calculations and design support for mechanical works.",cat:"MEP",locked:1,icon:"fan",color:"#22d3ee",url:"https://hishammo07.github.io/MEP/HVAC_V03.html"},
 {name:"Submittal Builder",tag:"MATERIAL SUBMITTALS",desc:"Prepare organised material submittals ready to send for approval.",cat:"MEP",icon:"file",color:"#e0b86a",url:"https://hishammo07.github.io/MAT-SUB/Mat-Sub-V07.html"},
+{name:"AD Studio",tag:"PRESENTATION AND VIDEO AD",desc:"Edit company decks and social video ads, then export to PowerPoint or video.",cat:"Media",locked:1,icon:"play",color:"#c084fc",url:"https://hishammo07.github.io/AD/AD.html"},
 {name:"SWRO Desalination",tag:"DESALINATION PLANTS",desc:"Seawater reverse osmosis (SWRO) desalination plant calculations and design.",cat:"Water",locked:1,icon:"wave",color:"#f472b6",url:"https://hishammo07.github.io/RO/SWRO.html"},
 {name:"Personal Financing",tag:"PERSONAL FINANCE",desc:"Plan and calculate personal financing and repayments.",cat:"Finance",locked:1,icon:"coin",color:"#a3e635",url:"https://hishammo07.github.io/Fin/Personal-Financing.html"}
 ];
-var ORDER=["Pool System","Submittal Builder","Pump Selector","Piping Cost Estimator","Piping Calculator","Accessories Catalogue","SWRO Desalination","Pool 3D Simulator","HVAC MEP Designer","Personal Financing"];
+var ORDER=["Pool System","Submittal Builder","Pump Selector","Piping Cost Estimator","Piping Calculator","Accessories Catalogue","AD Studio","SWRO Desalination","Pool 3D Simulator","HVAC MEP Designer","Personal Financing"];
 TOOLS.sort(function(a,b){return ORDER.indexOf(a.name)-ORDER.indexOf(b.name)});
 var cats=["All"].concat(TOOLS.map(function(t){return t.cat}).filter(function(c,i,a){return a.indexOf(c)===i}));
 var cur="All",grid=document.getElementById("grid"),pills=document.getElementById("pills"),q=document.getElementById("q");
