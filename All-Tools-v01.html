@@ -79,6 +79,8 @@ footer b{color:var(--teal)}
 <script>
 // Edit this list to add or change tools: name, tag, desc, cat, icon, color, url
 var P={
+tag:"M3 12V4h8l9 9-8 8zM7.5 8h.01",
+folder:"M3 6h6l2 2h10v11H3z",
 image:"M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01",
 play:"M4 5h16v14H4zM10 9l5 3-5 3z",
 wave:"M3 9c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 14c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2",
@@ -101,11 +103,13 @@ var TOOLS=[
 {name:"HVAC MEP Designer",tag:"HVAC AND MEP",desc:"HVAC calculations and design support for mechanical works.",cat:"MEP",locked:1,icon:"fan",color:"#22d3ee",url:"https://hishammo07.github.io/MEP/HVAC_V03.html"},
 {name:"Submittal Builder",tag:"MATERIAL SUBMITTALS",desc:"Prepare organised material submittals ready to send for approval.",cat:"MEP",icon:"file",color:"#e0b86a",url:"https://hishammo07.github.io/MAT-SUB/Mat-Sub-V07.html"},
 {name:"Logo Stamper",tag:"LOGO WATERMARK",desc:"Add your logo to images and videos in a few clicks.",cat:"Media",icon:"image",color:"#fbbf24",url:"https://hishammo07.github.io/STAMP/STAMPER.html"},
+{name:"Pipe Labels",tag:"PIPE LABELING",desc:"Create and apply labels for pipes and equipment.",cat:"Finishing",icon:"tag",color:"#fb7185",url:"https://hishammo07.github.io/FINISHING/Labels"},
+{name:"Documents",tag:"PROJECT DOCUMENTS",desc:"Prepare and organise project documents and finishing paperwork.",cat:"Finishing",icon:"folder",color:"#7dd3fc",url:"https://hishammo07.github.io/FINISHING/Doucments"},
 {name:"AD Studio",tag:"PRESENTATION AND VIDEO AD",desc:"Edit company decks and social video ads, then export to PowerPoint or video.",cat:"Media",locked:1,icon:"play",color:"#c084fc",url:"https://hishammo07.github.io/AD/AD.html"},
 {name:"SWRO Desalination",tag:"DESALINATION PLANTS",desc:"Seawater reverse osmosis (SWRO) desalination plant calculations and design.",cat:"Water",locked:1,icon:"wave",color:"#f472b6",url:"https://hishammo07.github.io/RO/SWRO.html"},
 {name:"Personal Financing",tag:"PERSONAL FINANCE",desc:"Plan and calculate personal financing and repayments.",cat:"Finance",locked:1,icon:"coin",color:"#a3e635",url:"https://hishammo07.github.io/Fin/Personal-Financing.html"}
 ];
-var ORDER=["Pool System","Submittal Builder","Pump Selector","Piping Cost Estimator","Piping Calculator","Accessories Catalogue","Logo Stamper","AD Studio","SWRO Desalination","Pool 3D Simulator","HVAC MEP Designer","Personal Financing"];
+var ORDER=["Pool System","Submittal Builder","Pump Selector","Piping Cost Estimator","Piping Calculator","Accessories Catalogue","Logo Stamper","Pipe Labels","Documents","AD Studio","SWRO Desalination","Pool 3D Simulator","HVAC MEP Designer","Personal Financing"];
 TOOLS.sort(function(a,b){return ORDER.indexOf(a.name)-ORDER.indexOf(b.name)});
 var cats=["All"].concat(TOOLS.map(function(t){return t.cat}).filter(function(c,i,a){return a.indexOf(c)===i}));
 var cur="All",grid=document.getElementById("grid"),pills=document.getElementById("pills"),q=document.getElementById("q");
